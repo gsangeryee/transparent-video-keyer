@@ -1,0 +1,4 @@
+interface:
+  display_name: "Transparent Video Keyer"
+  short_description: "Turn solid-color MP4 backgrounds into alpha-transparent video."
+  default_prompt: "Convert this green-screen or solid-color MP4 into a transparent-background video."
